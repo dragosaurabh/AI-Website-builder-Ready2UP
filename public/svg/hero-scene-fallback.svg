@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none">
+  <!-- Ground -->
+  <rect x="20" y="350" width="560" height="40" rx="20" fill="#E9F4ED"/>
+  <!-- Tree left -->
+  <rect x="116" y="280" width="8" height="50" rx="4" fill="#8B6347"/>
+  <circle cx="120" cy="262" r="25" fill="#10B981"/>
+  <!-- Building -->
+  <rect x="210" y="200" width="180" height="160" rx="16" fill="#4F46E5"/>
+  <!-- Windows -->
+  <rect x="235" y="220" width="30" height="25" rx="6" fill="white" opacity="0.3"/>
+  <rect x="285" y="220" width="30" height="25" rx="6" fill="white" opacity="0.3"/>
+  <rect x="335" y="220" width="30" height="25" rx="6" fill="white" opacity="0.3"/>
+  <!-- Door -->
+  <rect x="280" y="305" width="40" height="50" rx="8" fill="#06B6D4"/>
+  <!-- Sign -->
+  <rect x="240" y="164" width="120" height="28" rx="14" fill="#108181"/>
+  <!-- Tree right -->
+  <rect x="475" y="290" width="10" height="60" rx="5" fill="#8B6347"/>
+  <circle cx="480" cy="252" r="30" fill="#10B981"/>
+  <!-- Person 1 -->
+  <circle cx="160" cy="290" r="12" fill="#F4D0A6"/>
+  <rect x="146" y="305" width="28" height="40" rx="14" fill="#06B6D4"/>
+  <!-- Person 2 -->
+  <circle cx="440" cy="290" r="12" fill="#F4D0A6"/>
+  <rect x="426" y="305" width="28" height="40" rx="14" fill="#108181"/>
+  <!-- Clouds -->
+  <ellipse cx="100" cy="60" rx="35" ry="11" fill="#E6EBF4" opacity="0.6"/>
+  <ellipse cx="450" cy="45" rx="40" ry="10" fill="#E6EBF4" opacity="0.4"/>
+</svg>
